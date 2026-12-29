@@ -1,0 +1,4 @@
+Algorithm,Success Rate (%),Average Walking Distance
+Q-Learning,100.0,5.559
+First Available,100.0,5.454
+Nearest Parking,100.0,3.2408
